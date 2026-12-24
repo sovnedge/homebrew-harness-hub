@@ -2,14 +2,14 @@
 # frozen_string_literal: true
 
 # Rendered by sovnedge/harness-hub's publish-harness-cli workflow from
-# packaging/homebrew/harness.rb.tmpl for the harness-v0.1.3 tag. Do not edit
+# packaging/homebrew/harness.rb.tmpl for the harness-v0.1.4 tag. Do not edit
 # by hand: the next release replaces this file.
 
 # Installs the Harness Hub command line from the Service Operations Nexus.
 class Harness < Formula
   desc "List, run and inspect Harness Hub harnesses"
   homepage "https://github.com/sovnedge/harness-hub"
-  version "0.1.3"
+  version "0.1.4"
   license :cannot_represent
 
   # artifacts.ops.sovn.net is internal-only (internal network or VPN) and
@@ -17,24 +17,24 @@ class Harness < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://artifacts.ops.sovn.net/repository/harness-hub/" \
-          "cli/0.1.3/harness-0.1.3-darwin-arm64.tar.gz"
-      sha256 "a23ba6bdaca01a5ccfde6957aab8dab4ebe97e41888df424127fc08f472f15d7"
+          "cli/0.1.4/harness-0.1.4-darwin-arm64.tar.gz"
+      sha256 "6d95c7037a3fa09cfe3640a262eb49bd2557eb569e53b81261bd06a054bf1135"
     else
       url "https://artifacts.ops.sovn.net/repository/harness-hub/" \
-          "cli/0.1.3/harness-0.1.3-darwin-amd64.tar.gz"
-      sha256 "7ae9245fd7f8fb7ccf792a250bad7beeab4ec63202188f61425e0f8a34faf4de"
+          "cli/0.1.4/harness-0.1.4-darwin-amd64.tar.gz"
+      sha256 "53be0a25c5007a10edbe0d8dd2f7311bc7df7c8e63ec6eb31b2eddcde7b5daf9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://artifacts.ops.sovn.net/repository/harness-hub/" \
-          "cli/0.1.3/harness-0.1.3-linux-arm64.tar.gz"
-      sha256 "53a259476fed2c9b3031452bbb15883c0db02181a9f365eaa0ef477a4d921ad3"
+          "cli/0.1.4/harness-0.1.4-linux-arm64.tar.gz"
+      sha256 "a4c8554c97a9196118e6b5bb958a6569de1fa97c16a5a65e398fbc229687a12d"
     else
       url "https://artifacts.ops.sovn.net/repository/harness-hub/" \
-          "cli/0.1.3/harness-0.1.3-linux-amd64.tar.gz"
-      sha256 "fb3120361e4892ab89248e05861a8870bdb198aa5dde54b363568b95fefbca9d"
+          "cli/0.1.4/harness-0.1.4-linux-amd64.tar.gz"
+      sha256 "c3ea86c24032833da848dd3ea4cb63e7006e726b34353dbaeef2e812ef48b1df"
     end
   end
 
